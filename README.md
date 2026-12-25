@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ahnaf Hasan
 
-### 💻 Computer Science Graduate | Aspiring Software Developer | Tech Enthusiast
+### 💻 Computer Science Student | Aspiring Software Developer | Tech Enthusiast
 
 \<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=ahnaf47&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=ahnaf47\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile views" />   \<img src="[https://img.shields.io/github/followers/ahnaf47?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/ahnaf47?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub followers" /> \</p>
 
